@@ -1,0 +1,55 @@
+.quests__list{
+    margin-top: 50px;
+    list-style: none;
+}
+
+h2{
+    margin-bottom: 20px;
+}
+.quests__list li{
+    display: flex;
+    align-items: center;
+}
+.quest__wrapper{
+    margin-right: 10px;
+}
+
+.check-btn{
+    width: 200px;
+    height: 30px;
+    background-color: transparent;
+    border: 2px solid black;
+    border-radius:50px;
+    cursor: pointer;
+    font-size: 18px;
+    transition: 1s;
+    margin: 10px 0;
+}
+.check-btn:hover{
+    background-color: black;
+    color: white;
+    cursor: pointer;
+    font-size: 18px;
+}
+
+.answer-inp{
+    border-radius: 20px;
+    border: 1px solid black;
+    outline: none;
+    padding: 5px;
+}
+
+.list{
+    list-style:none;
+}
+.list li a{
+    text-decoration: none;
+    font-size: 24px;
+    color: black;
+    transition: 1s;
+}
+
+.list li a:hover{
+    font-size: 27px;
+
+}

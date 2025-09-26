@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Математические тесты</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="degree.css">
+</head>
+<body>
+        <header class="container">
+        <nav>
+            <ul class="header__list">
+                <li><a href="index.html">Главная</a></li>
+                <li><a href="questions.html">Задачи</a></li>
+                <li><a href="algebra.html">Алгебра</a></li>
+                <li><a href="geometry.html">Геометрия</a></li>
+            </ul>
+        </nav>
+    </header>
+    <div class="container">
+        <div>
+            <h1>📊 Математические тесты</h1>
+            <div class="test-selector">
+                <button id="test1" class="test-btn active">Тест 1: Сложение/Вычитание</button>
+                <button id="test2" class="test-btn">Тест 2: Умножение/Деление</button>
+                <button id="test3" class="test-btn">Тест 3: Степени</button>
+                <button id="test4" class="test-btn">Тест 4: Смешанный</button>
+            </div>
+        </div>
+
+        <div id="testInfo" class="test-info">
+            <h2 id="testTitle">Тест 1: Сложение и вычитание</h2>
+            <p id="testDescription">Решите 10 примеров на сложение и вычитание чисел до 100</p>
+            <div class="time-info">Время: <span id="timeLimit">10 минут</span></div>
+        </div>
+
+        <div id="testContainer" class="test-container"></div>
+        
+        <div class="controls">
+            <button id="startTest" class="control-btn start">Начать тест</button>
+            <button id="checkTest" class="control-btn check" disabled>Проверить ответы</button>
+            <button id="resetTest" class="control-btn reset">Сбросить тест</button>
+        </div>
+
+        <div id="results" class="results hidden">
+            <h3>Результаты теста</h3>
+            <div id="score" class="score"></div>
+            <div id="timeSpent" class="time-spent"></div>
+            <div id="detailedResults"></div>
+        </div>
+
+        <div id="timer" class="timer hidden">
+            <span id="timeDisplay">10:00</span>
+        </div>
+    </div>
+    <script src="degree.js"></script>
+</body>
+</html>

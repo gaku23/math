@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Тест по множествам</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="sets.css">
+</head>
+<body>
+    <header class="container">
+        <nav>
+            <ul class="header__list">
+                <li><a href="index.html">Главная</a></li>
+                <li><a href="questions.html">Задачи</a></li>
+                <li><a href="algebra.html">Алгебра</a></li>
+                <li><a href="geometry.html">Геометрия</a></li>
+            </ul>
+        </nav>
+    </header>
+    <div class="container">
+        <div id="start-screen" class="screen active">
+            <h1>Тест по множествам</h1>
+            <p>Проверьте свои знания теории множеств</p>
+            <button id="start-btn" class="btn">Начать тест</button>
+        </div>
+
+        <div id="test-screen" class="screen">
+            <div class="header">
+                <span id="question-number">Вопрос 1/5</span>
+                <span id="timer">Время: 60 сек</span>
+            </div>
+            
+            <div id="question-container">
+                <h2 id="question-text"></h2>
+                <div id="options-container" class="options"></div>
+            </div>
+            
+            <div class="navigation">
+                <button id="prev-btn" class="btn secondary">Назад</button>
+                <button id="next-btn" class="btn">Далее</button>
+                <button id="submit-btn" class="btn primary">Завершить</button>
+            </div>
+        </div>
+
+        <div id="result-screen" class="screen">
+            <h1>Результаты теста</h1>
+            <div id="score" class="score"></div>
+            <div id="results-details"></div>
+            <button id="restart-btn" class="btn">Пройти еще раз</button>
+        </div>
+    </div>
+
+    <script src="sets.js"></script>
+</body>
+</html>

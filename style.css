@@ -1,0 +1,33 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Roboto:ital,wght@0,100..900;1,100..900&family=Rubik:ital,wght@0,300..900;1,300..900&display=swap');
+*{
+     font-family: "Roboto", sans-serif;
+     margin: 0;
+     padding: 0;
+}
+.container{
+    width: 100%;
+    max-width: 1280px;
+    margin: 0 auto;
+}
+
+.header__list{
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+    height: 100px;
+}
+.header__list li a{
+    text-decoration: none;
+    color: black;
+    font-size: 24px;
+    transition: 1s;
+}
+.header__list li a:hover{
+    font-size: 27px;
+}
+
+img {
+    margin:20px;
+}
